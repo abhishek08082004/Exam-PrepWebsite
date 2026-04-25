@@ -1,0 +1,372 @@
+/* .container , .container-fluid{
+    background: linear-gradient(#e66465, #9198e5);
+    
+} */
+
+/* Add this in a separate CSS file or in a <style> block */
+
+body {
+  background: linear-gradient(135deg, #f2f6fc, #e0eafc);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.card {
+  animation: fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+
+body {
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.login-page {
+  background-size: cover;
+  background-position: center;
+  padding: 20px;
+}
+
+.card {
+  animation: fadeInUp 0.6s ease;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.color{
+   background: linear-gradient(#023b49, #92d0ef);
+}
+
+.sidebar {
+  width: 220px;
+  min-height: 100vh;
+  position: fixed;
+}
+
+.cols{
+   background: linear-gradient(#12343b, #7d8c8f);
+}
+.content {
+  margin-left: 220px;
+  width: calc(100% - 220px);
+}
+
+.nav-link {
+  font-weight: 500;
+  transition: 0.2s ease-in-out;
+}
+
+.nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 5px;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f0f2f5;
+}
+
+.admin-dashboard {
+  min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 240px;
+  background: linear-gradient(180deg, #2c3e50, #4ca1af);
+  color: white;
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  overflow-y: auto;
+}
+
+.sidebar-title {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+
+.nav-link {
+  color: #ecf0f1;
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  transition: background 0.3s;
+  display: flex;
+  align-items: center;
+}
+
+.nav-link:hover {
+  background: rgba(255,255,255,0.2);
+  padding-left: 1.2rem;
+}
+
+
+
+
+.sidebar {
+  width: 250px;
+}
+
+.bg-gradient-primary {
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+}
+
+.bg-gradient-success {
+  background: linear-gradient(to right, #11998e, #38ef7d);
+}
+
+.bg-gradient-warning {
+  background: linear-gradient(to right, #f7971e, #ffd200);
+}
+
+.navbar-brand{
+    opacity: 0.85;
+}
+
+.navbar-brand:hover{
+    opacity: 1;
+    cursor: pointer;
+}
+
+
+
+.image{
+  height: 60px;
+  width: 60px;
+  margin-left: 145px;
+  border-radius: 50%;
+
+}
+
+
+/* exams */
+
+.exam-table-wrapper {
+  background: #ffffff;
+  border: 1px solid #eaeaea;
+  border-radius: 16px;
+}
+
+.table thead th {
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  background-color: #f8f9fa;
+}
+
+.table tbody tr:hover {
+  background-color: #f1f3f5;
+  transition: background-color 0.3s;
+}
+
+.btn-outline-primary {
+  transition: all 0.3s ease;
+}
+
+.btn-outline-primary:hover {
+  background-color: #6f42c1;
+  color: white;
+  border-color: #6f42c1;
+}
+
+
+/* result */
+
+.card {
+  border: 1px solid #e0e0e0;
+  background-color: #ffffff;
+  border-radius: 1rem;
+}
+
+.table th {
+  font-weight: 600;
+  color: #6f42c1;
+  background-color: #f8f9fa;
+}
+
+.badge {
+  font-size: 0.8rem;
+  padding: 0.4em 0.7em;
+}
+
+
+/* change password */
+
+.change-password-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(to right top, #eeecf3, #f6f2f9);
+  padding: 30px;
+}
+
+.form-card {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 40px;
+  max-width: 480px;
+  width: 100%;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+}
+
+.form-card label {
+  font-weight: 500;
+  margin-bottom: 6px;
+  display: block;
+  color: #333;
+}
+
+.form-control {
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 0.95rem;
+  border: 1px solid #ccc;
+  transition: 0.3s;
+}
+
+.form-control:focus {
+  border-color: #6f42c1;
+  box-shadow: 0 0 0 0.2rem rgba(49, 126, 194, 0.2);
+}
+
+.btn-gradient {
+  background: linear-gradient(to right, #8c6bd8, #a468da);
+  color: white;
+  font-weight: 600;
+  padding: 12px;
+  border-radius: 50px;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn-gradient:hover {
+  background: linear-gradient(to right, #854bcf, #e0dae8);
+}
+
+.text-gradient {
+  background: linear-gradient(to right, #7364e7, #924fda);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+
+/* message */
+
+.modern-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+  font-family: 'Arial', sans-serif;
+}
+
+.card {
+  background-color: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+}
+
+.heading {
+  margin-bottom: 15px;
+  font-size: 1.5rem;
+  color: #333;
+  text-align: center;
+}
+
+.input-text {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+  font-size: 1rem;
+}
+
+.gradient-btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #6f42c1, #b370ef);
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease; 
+}
+
+.gradient-btn:hover {
+  background: linear-gradient(90deg, #582ab8, #9a5ee0);
+}
+
+.table-container {
+  overflow-x: auto;
+}
+
+.modern-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+.modern-table th,
+.modern-table td {
+  padding: 12px 8px;
+  border-bottom: 1px solid #eee;
+}
+
+.modern-table thead th {
+  color: #555;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.modern-table tbody tr:hover {
+  background-color: #f9f9f9;
+}
+
+.action-btn {
+  background: transparent;
+  border: none;
+  color: #e55353;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.action-btn:hover {
+  color: #c12a2a;
+}
+
+.empty-msg {
+  text-align: center;
+  padding: 20px 0;
+  color: #777;
+}
+
+
